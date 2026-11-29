@@ -40,20 +40,7 @@ fila-tad/
 - `redimensionar` dobra a capacidade e copia os elementos na ordem da fila, a partir do `inicio`.
 - `destruir` libera toda a memória alocada (testado com `valgrind --leak-check=full`: 0 bytes perdidos).
 
-## Como compilar e executar
 
-Todos os comandos são executados na pasta raiz do projeto. Os valores de teste já estão fixos em cada `main`.
-
-```bash
-# Demonstração das três filas
-g++ -Iinclude src/*.cpp -o fila
-./fila
-
-# Exercícios
-g++ -Iinclude src/exercicios/exercicio1.cpp src/FilaDinamica.cpp -o exercicio1
-g++ src/exercicios/exercicio2.cpp -o exercicio2
-g++ -Iinclude src/exercicios/exercicio3.cpp src/FilaDinamica.cpp -o exercicio3
-g++ src/exercicios/exercicio4.cpp -o exercicio4
 ```
 
 No Windows, execute `fila.exe`, `exercicio1.exe` etc.
